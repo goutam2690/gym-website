@@ -1,0 +1,45 @@
+{
+  "name": "gym-website-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "db": "node scripts/dev-db.mjs",
+    "seed": "node --env-file=.env.local scripts/seed.mjs",
+    "seed:reset": "node --env-file=.env.local scripts/seed.mjs --reset",
+    "create-admin": "node --env-file=.env.local scripts/create-admin.mjs",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:integration": "node --test \"tests/integration/*.test.mjs\""
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.12.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.3",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.95.0",
+    "mongoose": "^9.13.6",
+    "next": "^16.5.3",
+    "nodemailer": "^11.1.0",
+    "pdfkit": "^0.21.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "write-excel-file": "^4.1.23",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "mongodb-memory-server": "^12.1.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
